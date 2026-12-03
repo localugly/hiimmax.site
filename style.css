@@ -22,13 +22,6 @@ body {
     max-width: 700px;
 }
 
-.hello {
-    font-size: 16px;
-    color: #777;
-    margin-bottom: 12px;
-    letter-spacing: 3px;
-}
-
 h1 {
     font-size: clamp(48px, 10vw, 90px);
     font-weight: 700;
