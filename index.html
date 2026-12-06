@@ -1,112 +1,64 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>hi im max.</title>
-    <meta name="description" content="just existing on the internet.">
-
+    <title>hi im max</title>
     <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
 </head>
-
 <body>
+    <main class="profile">
+        <p class="hello" id="hello">HELLO.</p>
+        <h1>hi im max</h1>
+        <p class="subtitle">just existing on the internet.</p>
 
-    <main class="container">
+        <div class="reveal-box" id="revealBox">SOCIALS</div>
 
-        <!-- Profile -->
-        <div class="profile">
-
-            <div class="avatar" id="avatar">
-                m.
-            </div>
-
-            <p class="hello">HELLO.</p>
-
-            <h1>hi im max</h1>
-
-            <p class="subtitle">
-                just existing on the internet.
-            </p>
-
+        <div class="revealed-socials" id="revealedSocials" hidden>
+            <a href="https://www.instagram.com/unusualcriminality/" target="_blank" rel="noopener noreferrer">INSTAGRAM</a>
+            <a href="https://discord.com/users/1158327486950682686" target="_blank" rel="noopener noreferrer">DISCORD</a>
         </div>
-
-        <!-- Interactive box -->
-        <div class="reveal-box" id="revealBox">
-            <span class="click-text">CLICK ME.</span>
-            <span class="hidden-text">hi im max</span>
-        </div>
-
-        <!-- Social links -->
-        <div class="socials">
-            <a href="#" target="_blank">github</a>
-            <a href="#" target="_blank">discord</a>
-            <a href="#" target="_blank">other</a>
-        </div>
-
-        <!-- Footer -->
-        <footer id="footer">
-            © 2026 MAX.
-        </footer>
-
     </main>
 
-    <!-- Secret notification -->
+    <footer>
+        <p id="footerSecret">© 2026 MAX.</p>
+    </footer>
+
     <div class="notification" id="notification"></div>
 
-    <!-- Terminal -->
     <div class="terminal-overlay" id="terminalOverlay" hidden>
-
         <div class="terminal">
-
             <div class="terminal-header">
-                <span>max@hiimmax:~</span>
-                <button id="closeTerminal">×</button>
+                <span>MAX TERMINAL</span>
+                <button id="closeTerminal" type="button">×</button>
             </div>
 
-            <div class="terminal-content">
-
-                <p>Welcome to nowhere.</p>
-                <p>Type <span>help</span> for available commands.</p>
-
-                <div class="terminal-output" id="terminalOutput"></div>
-
-                <form id="terminalForm">
-                    <label for="terminalInput">></label>
-                    <input
-                        type="text"
-                        id="terminalInput"
-                        placeholder="enter command..."
-                        autocomplete="off"
-                    >
-                </form>
-
+            <div class="terminal-output" id="terminalOutput">
+                <div>welcome. type <span>help</span> to see available commands.</div>
             </div>
 
+            <form id="terminalForm">
+                <span>&gt;</span>
+                <input
+                    type="text"
+                    id="terminalInput"
+                    autocomplete="off"
+                    spellcheck="false"
+                    placeholder="enter command..."
+                >
+            </form>
         </div>
-
     </div>
 
-    <!-- Hidden page -->
-    <div class="secret-page" id="secretPage" hidden>
+    <section class="secret-page" id="secretPage" hidden>
+        <div>
+            <p class="secret-label">YOU FOUND SOMETHING.</p>
+            <h1>well, hello.</h1>
+            <p>you weren't supposed to find this.</p>
+            <p class="secret-hint">maybe there's more hidden here.</p>
+        </div>
+    </section>
 
-        <button id="closeSecret" class="secret-close">×</button>
-
-        <p class="secret-label">YOU FOUND SOMETHING.</p>
-
-        <h2>well, hello.</h2>
-
-        <p>
-            you weren't supposed to find this.
-        </p>
-
-        <p class="secret-small">
-            maybe there's more hidden here.
-        </p>
-
-    </div>
-
+    <script src="script.js"></script>
 </body>
 </html>
