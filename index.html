@@ -4,7 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>hi im max.</title>
+    <meta name="description" content="just existing on the internet.">
 
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
@@ -12,17 +14,99 @@
 
 <body>
 
-    <div class="container">
+    <main class="container">
 
-        <h1>hi im max</h1>
+        <!-- Profile -->
+        <div class="profile">
 
+            <div class="avatar" id="avatar">
+                m.
+            </div>
+
+            <p class="hello">HELLO.</p>
+
+            <h1>hi im max</h1>
+
+            <p class="subtitle">
+                just existing on the internet.
+            </p>
+
+        </div>
+
+        <!-- Interactive box -->
         <div class="reveal-box" id="revealBox">
-            <p class="click-text">CLICK ME FOR A SECRET!!</p>
+            <span class="click-text">CLICK ME.</span>
             <span class="hidden-text">hi im max</span>
         </div>
+
+        <!-- Social links -->
+        <div class="socials">
+            <a href="#" target="_blank">github</a>
+            <a href="#" target="_blank">discord</a>
+            <a href="#" target="_blank">other</a>
+        </div>
+
+        <!-- Footer -->
+        <footer id="footer">
+            © 2026 MAX.
+        </footer>
+
+    </main>
+
+    <!-- Secret notification -->
+    <div class="notification" id="notification"></div>
+
+    <!-- Terminal -->
+    <div class="terminal-overlay" id="terminalOverlay" hidden>
+
+        <div class="terminal">
+
+            <div class="terminal-header">
+                <span>max@hiimmax:~</span>
+                <button id="closeTerminal">×</button>
+            </div>
+
+            <div class="terminal-content">
+
+                <p>Welcome to nowhere.</p>
+                <p>Type <span>help</span> for available commands.</p>
+
+                <div class="terminal-output" id="terminalOutput"></div>
+
+                <form id="terminalForm">
+                    <label for="terminalInput">></label>
+                    <input
+                        type="text"
+                        id="terminalInput"
+                        placeholder="enter command..."
+                        autocomplete="off"
+                    >
+                </form>
+
+            </div>
+
+        </div>
+
     </div>
 
-    <footer>© 2026</footer>
+    <!-- Hidden page -->
+    <div class="secret-page" id="secretPage" hidden>
+
+        <button id="closeSecret" class="secret-close">×</button>
+
+        <p class="secret-label">YOU FOUND SOMETHING.</p>
+
+        <h2>well, hello.</h2>
+
+        <p>
+            you weren't supposed to find this.
+        </p>
+
+        <p class="secret-small">
+            maybe there's more hidden here.
+        </p>
+
+    </div>
 
 </body>
 </html>
