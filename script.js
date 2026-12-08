@@ -1,1 +1,308 @@
-(()=>{const _0x=["cmV2ZWFsQm94","cmV2ZWFsZWRTb2NpYWxz","aGVsbG8=","Zm9vdGVyU2VjcmV0","bm90aWZpY2F0aW9u","dGVybWluYWxPdmVybGF5","dGVybWluYWxJbnB1dA==","dGVybWluYWxPdXRwdXQ=","dGVybWluYWxGb3Jt","Y2xvc2VUZXJtaW5hbA==","c2VjcmV0UGFnZQ==","Y2xpY2s=","ZGlzYXBwZWFyaW5n","c2hvdw==","dGhyZWUga2V5cyBvcGVuIGEgZG9vci4gQ1RSTCArIFNISUZUICsgSy4=","a2V5ZG93bg==","aw==","RXNjYXBl","c3VibWl0","d2VsY29tZS4gdHlwZSA=","aGVscA==","cGxheQ==","dW5sb2NrICMjIw==","cGxheS1oaW50","dW5sb2NrLWhpbnQ=","YXZhaWxhYmxlIGNvbW1hbmRzOg==","bG9vaw==","c3RhdHVz","aGludA==","Y2hvb3NlIEEgLyBCIC8gQw==","bm90aGluZyBsb29rcyBvdXQgb2YgcGxhY2Uu","dGhyZWUgYm94ZXMuIHRocmVlIHN0YXRlbWVudHMu","b25seSBvbmUgc3RhdGVtZW50IHRlbGxzIHRoZSB0cnV0aC4=","c3lzdGVtOiBvbmxpbmU=","dXNlcjogdW5rbm93bg==","bG9jYXRpb246IHVua25vd24=","c2VjcmV0czogdW5kaXNjb3ZlcmVk","IA==","PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0=","ICAgICAgICAgIFRIRSBMSUFSJ1MgUk9PTQ==","QSBrZXkgaXMgaGlkZGVuIGluc2lkZSBvbmUgb2YgdGhyZWUgYm94ZXMu","RWFjaCBib3ggaGFzIGEgc3RhdGVtZW50IHdyaXR0ZW4gb24gaXQu","RXhhY3RseSBPTkUgc3RhdGVtZW50IGlzIHRydWUu","W0FdIFRoZSBrZXkgaXMgTk9UIGluIEJveCBCLg==","W0JdIFRoZSBrZXkgSVMgaW4gQm94IEIu","W0NdIFRoZSBrZXkgaXMgTk9UIGluIEJveCBDLg==","V2hpY2ggYm94IGNvbnRhaW5zIHRoZSBrZXk/","VHlwZTogY2hvb3NlIEEsIGNob29zZSBCLCBvciBjaG9vc2UgQy4=","VHlwZSBoaW50IGlmIHlvdSBnZXQgc3R1Y2su","eW91IGhhdmVuJ3Qgc3RhcnRlZCB0aGUgZ2FtZS4gdHlwZSBwbGF5Lg==","eW91IGFscmVhZHkgc29sdmVkIHRoaXMu","QQ==","Qg==","Qw==","Li4u","Q09SUkVDVC4=","VGhlIGtleSB3YXMgaW5zaWRlIEJveCBDLg==","T25seSBvbmUgc3RhdGVtZW50IHdhcyB0cnVlLg==","QSBuZXcgY29tbWFuZCBoYXMgYmVjb21lIGF2YWlsYWJsZS4=","SU5DT1JSRUNULg==","VGhhdCBhbnN3ZXIgYnJlYWtzIHRoZSBvbmUtdHJ1dGggcnVsZS4=","VHJ5IGFnYWluLg==","dGhlcmUgaXMgbm90aGluZyB0byBoaW50IGF0IHlldC4gdHlwZSBwbGF5Lg==","eW91IGFscmVhZHkga25vdyB0aGUgYW5zd2VyLg==","SElOVDo=","VGVzdCBlYWNoIHBvc3NpYmxlIGxvY2F0aW9uIGZvciB0aGUga2V5Lg==","Q291bnQgaG93IG1hbnkgc3RhdGVtZW50cyBiZWNvbWUgdHJ1ZS4=","T25seSBvbmUgbG9jYXRpb24gbWFrZXMgZXhhY3RseSBvbmUgc3RhdGVtZW50IHRydWUu","PiA=","Y2hvb3NlIA==","dW5sb2NrIG1heA==","QUNDRVNTIEdSQU5URUQu","d2VsY29tZSBiYWNrLCBtYXgu","QUNDRVNTIERFTklFRC4=","eW91IGhhdmVuJ3QgZWFybmVkIHRoZSBrZXkgeWV0Lg==","dW5rbm93biBjb21tYW5kLiB0eXBlIGhlbHAu"];const _s=i=>atob(_0x[i]),_e=i=>document.getElementById(_s(i)),_b=_e(0),_r=_e(1),_h=_e(2),_f=_e(3),_n=_e(4),_o=_e(5),_i=_e(6),_t=_e(7),_m=_e(8),_c=_e(9),_p=_e(10);let _nt,_hc=false,_fc=0,_gs=false,_gd=false;_b.addEventListener(_s(11),()=>{_b.classList.add(_s(12));setTimeout(()=>{_b.hidden=true;_r.hidden=false},400)});function _sn(v){_n.textContent=v;_n.classList.add(_s(13));clearTimeout(_nt);_nt=setTimeout(()=>_n.classList.remove(_s(13)),3500)}_h.addEventListener(_s(11),()=>{if(!_hc){_sn("the bottom of this page has something to say.");_hc=true}});_f.addEventListener(_s(11),()=>{if(++_fc===3)_sn(_s(14))});function _op(){_o.hidden=false;_i.value="";_i.focus();_t.scrollTop=_t.scrollHeight}function _cl(){_o.hidden=true}_c.addEventListener(_s(11),_cl);document.addEventListener(_s(15),e=>{if(e.ctrlKey&&e.shiftKey&&e.key.toLowerCase()===_s(16)){e.preventDefault();_op()}if(e.key===_s(17))_cl()});function _pl(v){const d=document.createElement("div"),q=v.trim().toLowerCase();if(q===_s(21)&&!_gd||q===_s(22)&&_gd){const z=document.createElement("span");z.className=q===_s(21)?_s(23):_s(24);z.textContent=v.trim();d.appendChild(z)}else d.textContent=v;_t.appendChild(d);_t.scrollTop=_t.scrollHeight}const _cmd={help:[_s(25),_s(20),_s(26),_s(27),_s(21),_s(28),_s(29),_s(22)],look:[_s(30),_s(31),_s(32)],status:[_s(33),_s(34),_s(35),_s(36)]};function _start(){_gs=true;_gd=false;[_s(37),_s(38),_s(39),_s(37),_s(40),_s(41),_s(42),_s(43),_s(37),_s(44),_s(45),_s(46),_s(47),_s(48),_s(49),_s(37)].forEach(_pl)}function _choose(v){if(!_gs)return _pl(_s(50));if(_gd)return _pl(_s(51));if(!["A","B","C"].includes(v))return _pl("choose A, B, or C.");if(v==="C"){_gd=true;document.querySelectorAll(".play-hint").forEach(x=>x.classList.remove("play-hint"));[_s(37),_s(52),_s(37),_s(53),_s(54),_s(55),_s(56),_s(57),_s(37),_s(58)].forEach(_pl)}else{[_s(37),_s(59),_s(60),_s(61),_s(37)].forEach(_pl)}}function _hint(){if(!_gs)return _pl(_s(62));if(_gd)return _pl(_s(63));[_s(37),_s(64),_s(65),_s(66),_s(67),_s(37)].forEach(_pl)}_m.addEventListener(_s(18),e=>{e.preventDefault();const v=_i.value.trim().toLowerCase();if(!v)return;_pl(_s(68)+v);if(v===_s(20))_cmd.help.forEach(_pl);else if(v===_s(26))_cmd.look.forEach(_pl);else if(v===_s(27))_cmd.status.forEach(_pl);else if(v===_s(21))_start();else if(v===_s(28))_hint();else if(v.startsWith(_s(69)))_choose(v.slice(7).trim().toUpperCase());else if(v===_s(70)){if(_gd){_pl(_s(37));_pl(_s(71));_pl(_s(72));setTimeout(()=>{_o.hidden=true;_p.hidden=false},900)}else{_pl(_s(37));_pl(_s(73));_pl(_s(74))}}else _pl(_s(75));_i.value="";_i.focus();_t.scrollTop=_t.scrollHeight})})();
+
+const box = document.getElementById("revealBox");
+const revealedSocials = document.getElementById("revealedSocials");
+const hello = document.getElementById("hello");
+const footerSecret = document.getElementById("footerSecret");
+const notification = document.getElementById("notification");
+const terminalOverlay = document.getElementById("terminalOverlay");
+const terminalInput = document.getElementById("terminalInput");
+const terminalOutput = document.getElementById("terminalOutput");
+const terminalForm = document.getElementById("terminalForm");
+const closeTerminal = document.getElementById("closeTerminal");
+const secretPage = document.getElementById("secretPage");
+
+const ANALYTICS_URL = "https://max-analytics.hiimmax1.workers.dev";
+
+fetch(`${ANALYTICS_URL}/track`, {
+    method: "POST",
+    mode: "cors",
+    credentials: "omit",
+    keepalive: true
+}).catch(() => {});
+
+box.addEventListener("click", () => {
+    box.classList.add("disappearing");
+
+    setTimeout(() => {
+        box.hidden = true;
+        revealedSocials.hidden = false;
+    }, 400);
+});
+
+let notificationTimeout;
+
+function showNotification(message) {
+    notification.textContent = message;
+    notification.classList.add("show");
+
+    clearTimeout(notificationTimeout);
+
+    notificationTimeout = setTimeout(() => {
+        notification.classList.remove("show");
+    }, 3500);
+}
+
+let helloClicked = false;
+
+hello.addEventListener("click", () => {
+    if (!helloClicked) {
+        showNotification("the bottom of this page has something to say.");
+        helloClicked = true;
+    }
+});
+
+let footerClicks = 0;
+
+footerSecret.addEventListener("click", () => {
+    footerClicks++;
+
+    if (footerClicks === 3) {
+        showNotification("three keys open a door. CTRL + SHIFT + K.");
+    }
+});
+
+document.addEventListener("keydown", (event) => {
+    if (
+        event.ctrlKey &&
+        event.shiftKey &&
+        event.key.toLowerCase() === "k"
+    ) {
+        event.preventDefault();
+        openTerminal();
+    }
+
+    if (event.key === "Escape") {
+        closeTerminalWindow();
+    }
+});
+
+function openTerminal() {
+    terminalOverlay.hidden = false;
+    terminalInput.value = "";
+    terminalInput.focus();
+    terminalOutput.scrollTop = terminalOutput.scrollHeight;
+}
+
+function closeTerminalWindow() {
+    terminalOverlay.hidden = true;
+}
+
+closeTerminal.addEventListener("click", closeTerminalWindow);
+
+let gameStarted = false;
+let gameSolved = false;
+
+function printLine(message) {
+    const line = document.createElement("div");
+
+    if (message.trim().toLowerCase() === "play" && !gameSolved) {
+        const hint = document.createElement("span");
+        hint.className = "play-hint";
+        hint.textContent = "play";
+        line.appendChild(hint);
+    } else if (
+        message.trim().toLowerCase() === "unlock ###" &&
+        gameSolved
+    ) {
+        const hint = document.createElement("span");
+        hint.className = "unlock-hint";
+        hint.textContent = "unlock ###";
+        line.appendChild(hint);
+    } else {
+        line.textContent = message;
+    }
+
+    terminalOutput.appendChild(line);
+    terminalOutput.scrollTop = terminalOutput.scrollHeight;
+}
+
+const commands = {
+    help: [
+        "available commands:",
+        "help",
+        "look",
+        "status",
+        "views",
+        "play",
+        "hint",
+        "choose A / B / C",
+        "unlock ###"
+    ],
+
+    look: [
+        "nothing looks out of place.",
+        "three boxes. three statements.",
+        "only one statement tells the truth."
+    ],
+
+    status: [
+        "system: online",
+        "user: unknown",
+        "location: unknown",
+        "secrets: undiscovered"
+    ]
+};
+
+async function showViews() {
+    printLine(" ");
+    printLine("MAX SITE ANALYTICS");
+    printLine("------------------");
+    printLine("connecting...");
+
+    try {
+        const response = await fetch(`${ANALYTICS_URL}/stats`, {
+            method: "GET",
+            mode: "cors",
+            credentials: "omit",
+            cache: "no-store"
+        });
+
+        if (!response.ok) {
+            throw new Error("Analytics unavailable");
+        }
+
+        const data = await response.json();
+
+        terminalOutput.lastElementChild.remove();
+
+        printLine(`unique visitors: ${data.uniqueVisitors}`);
+        printLine(`total views:     ${data.totalViews}`);
+    } catch {
+        terminalOutput.lastElementChild.remove();
+        printLine("analytics unavailable.");
+        printLine("try again later.");
+    }
+
+    printLine(" ");
+}
+
+function startGame() {
+    gameStarted = true;
+    gameSolved = false;
+
+    printLine(" ");
+    printLine("================================");
+    printLine("          THE LIAR'S ROOM");
+    printLine("================================");
+    printLine(" ");
+    printLine("A key is hidden inside one of three boxes.");
+    printLine("Each box has a statement written on it.");
+    printLine("Exactly ONE statement is true.");
+    printLine(" ");
+    printLine("[A] The key is NOT in Box B.");
+    printLine("[B] The key IS in Box B.");
+    printLine("[C] The key is NOT in Box C.");
+    printLine(" ");
+    printLine("Which box contains the key?");
+    printLine("Type: choose A, choose B, or choose C.");
+    printLine("Type hint if you get stuck.");
+    printLine(" ");
+}
+
+function chooseBox(choice) {
+    if (!gameStarted) {
+        printLine("you haven't started the game. type play.");
+        return;
+    }
+
+    if (gameSolved) {
+        printLine("you already solved this.");
+        return;
+    }
+
+    if (!["A", "B", "C"].includes(choice)) {
+        printLine("choose A, B, or C.");
+        return;
+    }
+
+    if (choice === "C") {
+        gameSolved = true;
+
+        document.querySelectorAll(".play-hint").forEach(element => {
+            element.classList.remove("play-hint");
+        });
+
+        printLine(" ");
+        printLine("...");
+        printLine(" ");
+        printLine("CORRECT.");
+        printLine("The key was inside Box C.");
+        printLine("Only one statement was true.");
+        printLine(" ");
+        printLine("A new command has become available.");
+        printLine(" ");
+        printLine("unlock ###");
+    } else {
+        printLine(" ");
+        printLine("INCORRECT.");
+        printLine("That answer breaks the one-truth rule.");
+        printLine("Try again.");
+        printLine(" ");
+    }
+}
+
+function showHint() {
+    if (!gameStarted) {
+        printLine("there is nothing to hint at yet. type play.");
+        return;
+    }
+
+    if (gameSolved) {
+        printLine("you already know the answer.");
+        return;
+    }
+
+    printLine(" ");
+    printLine("HINT:");
+    printLine("Test each possible location for the key.");
+    printLine("Count how many statements become true.");
+    printLine("Only one location makes exactly one statement true.");
+    printLine(" ");
+}
+
+terminalForm.addEventListener("submit", async (event) => {
+    event.preventDefault();
+
+    const command = terminalInput.value.trim().toLowerCase();
+
+    if (!command) return;
+
+    printLine("> " + command);
+
+    if (command === "help") {
+        commands.help.forEach(printLine);
+    } else if (command === "look") {
+        commands.look.forEach(printLine);
+    } else if (command === "status") {
+        commands.status.forEach(printLine);
+    } else if (command === "views") {
+        await showViews();
+    } else if (command === "play") {
+        startGame();
+    } else if (command === "hint") {
+        showHint();
+    } else if (command.startsWith("choose ")) {
+        const choice = command.slice(7).trim().toUpperCase();
+        chooseBox(choice);
+    } else if (command === "unlock max") {
+        if (gameSolved) {
+            printLine(" ");
+            printLine("ACCESS GRANTED.");
+            printLine("welcome back, max.");
+
+            setTimeout(() => {
+                terminalOverlay.hidden = true;
+                secretPage.hidden = false;
+            }, 900);
+        } else {
+            printLine("ACCESS DENIED.");
+            printLine("you haven't earned the key yet.");
+        }
+    } else {
+        printLine("unknown command. type help.");
+    }
+
+    terminalInput.value = "";
+    terminalInput.focus();
+    terminalOutput.scrollTop = terminalOutput.scrollHeight;
+});
